@@ -1,0 +1,29 @@
+// Version information for genji-monogatari.exe
+#include <windows.h>
+
+IDI_ICON1               ICON                    "app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+  FILEVERSION 1,0,0,0
+  PRODUCTVERSION 1,0,0,0
+  MASK 0x3f
+  BEGIN
+    BLOCK "StringFileInfo"
+      BEGIN
+        BLOCK "040904E4"
+          BEGIN
+            VALUE "CompanyName", "Genji Studios"
+            VALUE "FileDescription", "Genji Monogatari - Snowflake Connection Utility"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "genji-monogatari"
+            VALUE "LegalCopyright", "Copyright (c) 2026"
+            VALUE "OriginalFilename", "genji-monogatari.exe"
+            VALUE "ProductName", "Genji Monogatari"
+            VALUE "ProductVersion", "1.0.0.0"
+          END
+      END
+    BLOCK "VarFileInfo"
+      BEGIN
+        VALUE "Translation", 0x409, 1252
+      END
+  END
